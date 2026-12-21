@@ -11,7 +11,7 @@
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <avro.version>1.11.5</avro.version>
+        <avro.version>1.9.2</avro.version>
         <java.version>1.8</java.version>
         <maven.compiler.source>${java.version}</maven.compiler.source>
         <maven.compiler.target>${java.version}</maven.compiler.target>
@@ -26,7 +26,7 @@
         <dependency>
             <groupId>ch.qos.logback</groupId>
             <artifactId>logback-classic</artifactId>
-            <version>1.2.13</version>
+            <version>1.2.3</version>
         </dependency>
         <dependency>
             <groupId>com.michalklempa</groupId>
@@ -145,13 +145,13 @@
                                 <include>**/*.avsc</include>
                             </includes>
                             <imports>
-                                <import>/home/michalklempa/q/avro-model/example-project/src/main/resources/avro/common/GPS.avsc</import>
-                                <import>/home/michalklempa/q/avro-model/example-project/src/main/resources/avro/common/Address.avsc</import>
-                                <import>/home/michalklempa/q/avro-model/example-project/src/main/resources/avro/common/Location.avsc</import>
-                                <import>/home/michalklempa/q/avro-model/example-project/src/main/resources/avro/common/PersonalInformation.avsc</import>
-                                <import>/home/michalklempa/q/avro-model/example-project/src/main/resources/avro/common/Department.avsc</import>
-                                <import>/home/michalklempa/q/avro-model/example-project/src/main/resources/avro/keys/EmployeeKey.avsc</import>
-                                <import>/home/michalklempa/q/avro-model/example-project/src/main/resources/avro/values/EmployeeValue.avsc</import>
+                                <import>/tmp/claude-1000/-home-anti-q-github/5126f9f6-6db6-4097-a505-14d7b3f86941/scratchpad/avro/avro-compose/example-project/src/main/resources/avro/common/Address.avsc</import>
+                                <import>/tmp/claude-1000/-home-anti-q-github/5126f9f6-6db6-4097-a505-14d7b3f86941/scratchpad/avro/avro-compose/example-project/src/main/resources/avro/common/GPS.avsc</import>
+                                <import>/tmp/claude-1000/-home-anti-q-github/5126f9f6-6db6-4097-a505-14d7b3f86941/scratchpad/avro/avro-compose/example-project/src/main/resources/avro/common/Location.avsc</import>
+                                <import>/tmp/claude-1000/-home-anti-q-github/5126f9f6-6db6-4097-a505-14d7b3f86941/scratchpad/avro/avro-compose/example-project/src/main/resources/avro/common/PersonalInformation.avsc</import>
+                                <import>/tmp/claude-1000/-home-anti-q-github/5126f9f6-6db6-4097-a505-14d7b3f86941/scratchpad/avro/avro-compose/example-project/src/main/resources/avro/common/Department.avsc</import>
+                                <import>/tmp/claude-1000/-home-anti-q-github/5126f9f6-6db6-4097-a505-14d7b3f86941/scratchpad/avro/avro-compose/example-project/src/main/resources/avro/keys/EmployeeKey.avsc</import>
+                                <import>/tmp/claude-1000/-home-anti-q-github/5126f9f6-6db6-4097-a505-14d7b3f86941/scratchpad/avro/avro-compose/example-project/src/main/resources/avro/values/EmployeeValue.avsc</import>
                             </imports>
                         </configuration>
                     </execution>
