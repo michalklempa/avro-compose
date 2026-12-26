@@ -8,6 +8,7 @@
   - [Download](#download)
     - [Simple JAR](#simple-jar)
     - [Maven setup](#maven-setup)
+  - [Publishing to Maven Central](#publishing-to-maven-central)
   - [References](#references)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
@@ -34,7 +35,7 @@ All you need is to provide the input schemas.
 ### Simple JAR
 To download the artifact run:
 ```
-mvn dependency:copy -Dartifact=com.michalklempa:avro-compose:0.0.1:jar:shaded -DoutputDirectory=.
+mvn dependency:copy -Dartifact=com.michalklempa:avro-compose:0.0.3:jar:shaded -DoutputDirectory=.
 ```
 For a simple example with composing schemas, look into [example-simple](./example-simple/README.md)
 
@@ -44,11 +45,20 @@ You may incorporate the artifact into your Java project as a dependency and then
         <dependency>
             <groupId>com.michalklempa</groupId>
             <artifactId>avro-compose</artifactId>
-            <version>0.0.1</version>
+            <version>0.0.3</version>
             <type>jar</type>
         </dependency>
 ```
 Full example project with `pom.xml` schema generation and even the `pom.xml` itself templated can be found in `[example-project](example-project/README.md)
+
+## Publishing to Maven Central
+Publishing goes through the Central Publisher Portal. It needs a portal token in `~/.m2/settings.xml` under the server id `central` and a published GPG key,
+see the [flink-state-metadata README](https://github.com/michalklempa/flink-state-metadata#publishing-to-maven-central) for the setup.
+```
+mvn clean verify -Prelease -Dgpg.skip                                       # check only, no signing, no upload
+mvn clean deploy -Prelease -s ~/.m2/settings.xml -Dgpg.keyname=<KEYID>      # release
+```
+The release is published automatically after validation and cannot be taken back. Set the version in `pom.xml` first, a published version cannot be replaced.
 
 ## References
 [[1] Björn Beskow: Serialization, Schema Compositionality and Apache Avro](https://callistaenterprise.se/blogg/teknik/2019/09/24/avro-schemas-and-compositionality/)

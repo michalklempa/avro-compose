@@ -27,7 +27,7 @@ You may incorporate the artifact into your Java project as a dependency and then
         <dependency>
             <groupId>com.michalklempa</groupId>
             <artifactId>avro-compose</artifactId>
-            <version>0.0.1</version>
+            <version>0.0.3</version>
         </dependency>
 ```
 
@@ -76,7 +76,7 @@ Setting up a basic avro-maven-plugin is covered in [1](#references), imports are
 Ensuring correct imports ordering can become tedious with growing number of schema files.
 Avro-compose tool is here to help. From command-line, we can output the default avro-maven-plugin build phase part of pom.xml with imports in correct order:
 ```bash
-java -jar avro-compose-0.0.1.jar --output.maven.pom -  ./src/main/resources/avro/
+java -jar avro-compose-0.0.3-shaded.jar --output.maven.pom -  ./src/main/resources/avro/
 ```
 Should output:
 ```

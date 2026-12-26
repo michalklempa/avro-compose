@@ -28,7 +28,7 @@ public class Main {
                     "Utility to compose large Avro schemas from set of smaller 'classes' which can be re-used as types.\n" +
                     "\n" +
                     "Example:\n" +
-                    "java -jar target/avro-compose-0.0.1-SNAPSHOT.jar \\\n" +
+                    "java -jar target/avro-compose-0.0.3-shaded.jar \\\n" +
                     "\t --log.level DEBUG\\\n" +
                     "\t --output.maven.pom pom_generated.xml \\\n" +
                     "\t --output.maven.template.file pom_template.xml \\\n" +
